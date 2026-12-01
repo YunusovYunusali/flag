@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./icon/uzbekistan.png">
+    <link rel="stylesheet" href="./main.css">
+    <title>Flags</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="nav-title">
+                Where in the world?
+            </h1>
+
+            <button class="mode-btn ">
+                       <i class="fa-solid fa-moon " ></i>
+                      <p>Dark Mode</p>
+            </button>
+             <button class="mode-btn1 hidden">
+                       <i class="fa-regular fa-sun"></i> <p>Light Mode</p>
+                     
+            </button>
+          
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="countries">
+                <div class="inp-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search for a country..." class="search">
+                </div>
+                <div class="selector">
+                    <button class="select-btn">
+                        <span class="select-label">Filter by Region</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <select class="select-list hidden">
+                        <option class="opt" value="" selected>All regions</option>
+                        <option class="opt" value="Africa">Africa</option>
+                        <option class="opt" value="Americas">Americas</option>
+                        <option class="opt" value="Asia">Asia</option>
+                        <option class="opt" value="Europe">Europe</option>
+                        <option class="opt" value="Oceania">Oceania</option>
+                        </select>
+                </div>
+               
+        </section>
+
+
+        <section class="Flags"></section>
+
+    </main>
+
+    <footer>
+
+    </footer>
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

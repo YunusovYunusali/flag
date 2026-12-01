@@ -1,0 +1,359 @@
+
+:root{
+    --primary-color: white;
+    --secondary-color:#FBFBFE;
+    --elements: black;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+button{
+    boder: none;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+input{
+    outline: none;
+}
+body{
+    background-color: var(--secondary-color);
+}
+.dark-mode{
+     --elements: white ;
+     --primary-color: black;
+     --secondary-color: #2B3844;
+   
+}
+.navbar{
+    max-width: 1440px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    margin-top: 30px;
+    background-color: var(--secondary-color);
+    box-shadow: -2px 5px 30px 3px rgba(0,0,0,0.59);
+    margin-left: auto;
+    margin-right: auto;
+}
+.nav-title{
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--elements);
+}
+.mode-btn1{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background-color: transparent;
+    color: var(--elements);
+    
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+       p{
+        font-size: 16px;
+        font-weight: 600;
+    }
+    i{
+        font-size: 20px;
+    }
+}
+.mode-btn{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background-color:orange;
+    background-color: transparent;
+    color: var(--elements);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    p{
+        font-size: 16px;
+        font-weight: 600;
+    }
+      i{
+        font-size: 20px;
+    }
+}
+
+.hidden{
+    display: none;
+}
+.countries{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.inp-search{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 38px;
+    margin-left: 20px;
+    width:400px;
+    border: 1px solid;
+    border-radius: 15px;
+    background-color: white;
+    
+   i{
+    padding: 19px 10px 19px 32px;
+   }
+
+}
+.search{
+    border: none;
+    width: 100%;
+    padding: 20px 10px;
+    font-size: 18px;
+    border-radius: 15px;
+}
+.selector{
+    margin-top: 38px;
+}
+.select-btn{
+    width: 200px;
+    height: 50px;
+    border: 1px solid;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.selector {
+  position: relative;
+}
+
+.select-list {
+    padding: 5px;
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 200px;
+  z-index: 10;
+}
+.opt{
+    font-size: 16px;
+    background-color: var(--secondary-color);
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;    
+}
+
+
+
+
+
+:root {
+  --card-bg: #ffffff;
+  --card-surface: #f8fafc;
+  --card-border: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-bg: #fef2f2;
+  --accent-border: #fecaca;
+  --accent-text: #b91c1c;
+  --badge-bg: #f1f5f9;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+  --radius-card: 18px;
+  --radius-sm: 10px;
+}
+.Flags {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+  padding: 24px;
+  max-width: 1540px;
+  margin: 0 auto;
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  padding: 24px;
+  text-align: center;
+  color: var(--elements);
+}
+
+.country-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: none;
+  margin: 0;
+
+  background: var(--secondary-color);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--text-primary);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.country-card:hover {
+  transform: translateY(-3px);
+  border-color: #cbd5e1;
+}
+
+.country-card__header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.country-card__flag-wrap {
+  flex-shrink: 0;
+  width: 84px;
+  height: 56px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--card-border);
+  background: var(--card-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.country-card__flag {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.country-card__title-group {
+  min-width: 0;
+  flex: 1;
+}
+
+.country-card__codes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--badge-bg);
+  color: var(--text-secondary);
+}
+
+.badge--code {
+  background: var(--accent-bg);
+  color: var(--accent-text);
+  border: 1px solid var(--accent-border);
+}
+
+.badge--status {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.country-card__name {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--elements);
+}
+
+.country-card__native {
+  margin: 2px 0 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.country-card__meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.pill {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--card-surface);
+  border: 1px solid var(--card-border);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.country-card__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 14px;
+  margin: 14px 0 0;
+}
+
+.stat-item {
+  background: var(--card-surface);
+  border: 1px solid #f1f5f9;
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+
+.stat-item__label {
+  margin: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+}
+
+.stat-item__value {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+@media (max-width: 500px) {
+  .country-card {
+    padding: 16px;
+  }
+
+  .country-card__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .country-card__stats {
+    grid-template-columns: 1fr;
+  }
+  .search{
+    width:300px
+  }
+  .countries{
+    display: flex;
+    flex-direction: column;
+  }
+  .inp-search{
+    margin-left: 10px;
+    max-width:300px;
+  }
+}
